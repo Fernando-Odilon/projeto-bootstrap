@@ -1,0 +1,11 @@
+
+/* Estilo extra apenas para visualizar as colunas */
+.debug-col {
+    background-color: #e9ecef;
+    border: 1px solid #dee2e6;
+        }
+
+.slider-content{
+    max-width: 80%;
+
+}
